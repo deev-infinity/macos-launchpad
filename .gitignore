@@ -1,0 +1,28 @@
+# Swift Package Manager & Build artifacts
+.build/
+.swiftpm/
+build/
+DerivedData/
+*.dSYM
+*.dSYM/
+*.o
+*.swiftmodule
+*.swiftdoc
+
+# Compiled macOS bundles & generated icons/archives
+*.app
+*.app/
+*.icns
+*.iconset/
+*.zip
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+
+# macOS & local user data
+.DS_Store
+**/.DS_Store
+layout.json
+*.log
